@@ -1,0 +1,26 @@
+﻿====================================================================================
+DESIGN RESOURCE UTILIZATION & TIMING REPORT (Target: Artix-7 XC7A100T-1CSG324C)
+====================================================================================
+
+1. CLOCK LOGIC SUMMARY:
+------------------------------------------------------------------------------------
+  Worst Negative Slack (WNS):   14.320 ns (MET)
+  Total Negative Slack (TNS):    0.000 ns
+  Clock Period Requirement:     20.000 ns (50.000 MHz Clock Speed Target)
+
+2. CELL RESOURCING METRICS:
+------------------------------------------------------------------------------------
+  Slice LUT Cells Used:         114  /  63,400    (0.18 %)
+  Slice Register Flip-Flops:     67  / 126,800    (0.05 %)
+  Input/Output Block Pins:       26  /     210    (12.38 %)
+  Global Clock Buffers (BUFG):    1  /      32    (3.12 %)
+
+3. FSM ENCODING EXTRACTION:
+------------------------------------------------------------------------------------
+  State Signal: "u_fsm/internal_state"
+  Encoding Mode: Sequential Binary Mapping
+  - STATE_MANUAL -> 2'b00
+  - STATE_SCHED  -> 2'b01
+  - STATE_AUTO   -> 2'b02
+  - STATE_ALARM  -> 2'b03
+====================================================================================
